@@ -1,0 +1,30 @@
+{"id": "q01", "question": "How many days of paid annual leave do full-time employees get?", "expected_sources": ["leave_policy.md"], "must_include": ["25"]}
+{"id": "q02", "question": "How many unused annual leave days can be carried over to next year?", "expected_sources": ["leave_policy.md"], "must_include": ["5"]}
+{"id": "q03", "question": "When is a doctor's certificate required for sick leave?", "expected_sources": ["leave_policy.md"], "must_include": ["3"]}
+{"id": "q04", "question": "How long is parental leave for the primary caregiver?", "expected_sources": ["leave_policy.md"], "must_include": ["26"]}
+{"id": "q05", "question": "What is the hotel cap per night in high-cost cities?", "expected_sources": ["expense_policy.md"], "must_include": ["300"]}
+{"id": "q06", "question": "Within how many days must expense claims be submitted?", "expected_sources": ["expense_policy.md"], "must_include": ["30"]}
+{"id": "q07", "question": "What is the daily meal allowance during business travel?", "expected_sources": ["expense_policy.md"], "must_include": ["60"]}
+{"id": "q08", "question": "What is the minimum password length?", "expected_sources": ["information_security_policy.md"], "must_include": ["14"]}
+{"id": "q09", "question": "How quickly must a lost laptop be reported to security?", "expected_sources": ["information_security_policy.md"], "must_include": ["1 hour"]}
+{"id": "q10", "question": "What are the four data classification levels?", "expected_sources": ["information_security_policy.md"], "must_include": ["restricted"]}
+{"id": "q11", "question": "Which days are team anchor days in the office?", "expected_sources": ["remote_work_policy.md"], "must_include": ["tuesday", "thursday"]}
+{"id": "q12", "question": "How long can I work remotely from another country?", "expected_sources": ["remote_work_policy.md"], "must_include": ["20"]}
+{"id": "q13", "question": "How long is the probation period?", "expected_sources": ["onboarding_guide.md"], "must_include": ["6 months"]}
+{"id": "q14", "question": "What is the annual learning budget per employee?", "expected_sources": ["onboarding_guide.md"], "must_include": ["1,500"]}
+{"id": "q15", "question": "What is the target first response time for a P1 incident?", "expected_sources": ["it_support_guide.md"], "must_include": ["15 minutes"]}
+{"id": "q16", "question": "How often are laptops refreshed?", "expected_sources": ["it_support_guide.md"], "must_include": ["3 years"]}
+{"id": "q17", "question": "Can I fly business class to a conference?", "expected_sources": ["expense_policy.md"], "must_include": ["8 hours"]}
+{"id": "q18", "question": "My grandmother died. How much time off do I get?", "expected_sources": ["leave_policy.md"], "must_include": ["2"]}
+{"id": "q19", "question": "How much money do I get to set up my home desk and chair?", "expected_sources": ["remote_work_policy.md"], "must_include": ["500"]}
+{"id": "q20", "question": "Is there a company contribution to my retirement savings?", "expected_sources": ["onboarding_guide.md"], "must_include": ["5"]}
+{"id": "q21", "question": "How fast does the screen lock when I walk away from my computer?", "expected_sources": ["information_security_policy.md"], "must_include": ["5 minutes"]}
+{"id": "q22", "question": "Who do I contact to get my VPN fixed at 7 in the evening?", "expected_sources": ["it_support_guide.md"], "must_include": ["20:00"]}
+{"id": "q23", "question": "Can I store customer card details on a USB stick?", "expected_sources": ["information_security_policy.md"], "must_include": ["never"]}
+{"id": "q24", "question": "How much is paid back when I drive my own car for work?", "expected_sources": ["expense_policy.md"], "must_include": ["0.40"]}
+{"id": "u01", "question": "How many days of jury duty leave do employees get?", "expected_sources": [], "must_include": []}
+{"id": "u02", "question": "Does the company pay for gym memberships?", "expected_sources": [], "must_include": []}
+{"id": "u03", "question": "What is the dress code in the office?", "expected_sources": [], "must_include": []}
+{"id": "u04", "question": "Who is the chief executive officer of Northwind Analytics?", "expected_sources": [], "must_include": []}
+{"id": "u05", "question": "What is the bonus percentage for senior engineers?", "expected_sources": [], "must_include": []}
+{"id": "u06", "question": "Is there free parking at the headquarters?", "expected_sources": [], "must_include": []}
