@@ -1,0 +1,48 @@
+# Local stack: PostgreSQL + pgvector, Ollama and the API.
+#   docker compose up -d
+#   docker compose exec ollama ollama pull nomic-embed-text
+#   docker compose exec ollama ollama pull llama3.2
+#   curl -X POST localhost:8000/ingest
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rag}
+      POSTGRES_DB: rag
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d rag"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    environment:
+      RAG_DATABASE_URL: postgresql://rag:${POSTGRES_PASSWORD:-rag}@db:5432/rag
+      RAG_OLLAMA_BASE_URL: http://ollama:11434
+      RAG_EMBEDDING_BACKEND: ${RAG_EMBEDDING_BACKEND:-ollama}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./documents:/app/documents:ro
+
+volumes:
+  pgdata:
+  ollama:
