@@ -1,0 +1,542 @@
+[
+  {
+    "id": "q01",
+    "question": "How many days of paid annual leave do full-time employees get?",
+    "answerable": true,
+    "retrieved": [
+      "leave_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.7967043061892273,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q02",
+    "question": "How many unused annual leave days can be carried over to next year?",
+    "answerable": true,
+    "retrieved": [
+      "leave_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.7737211110398964,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q03",
+    "question": "When is a doctor's certificate required for sick leave?",
+    "answerable": true,
+    "retrieved": [
+      "leave_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6655413053219601,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q04",
+    "question": "How long is parental leave for the primary caregiver?",
+    "answerable": true,
+    "retrieved": [
+      "leave_policy.md",
+      "leave_policy.md",
+      "onboarding_guide.md",
+      "remote_work_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.8319593653284608,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q05",
+    "question": "What is the hotel cap per night in high-cost cities?",
+    "answerable": true,
+    "retrieved": [
+      "expense_policy.md",
+      "expense_policy.md",
+      "remote_work_policy.md",
+      "leave_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6263951886352146,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q06",
+    "question": "Within how many days must expense claims be submitted?",
+    "answerable": true,
+    "retrieved": [
+      "expense_policy.md",
+      "onboarding_guide.md",
+      "remote_work_policy.md",
+      "leave_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.63467445455923,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q07",
+    "question": "What is the daily meal allowance during business travel?",
+    "answerable": true,
+    "retrieved": [
+      "expense_policy.md",
+      "expense_policy.md",
+      "remote_work_policy.md",
+      "leave_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.7963278886690944,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q08",
+    "question": "What is the minimum password length?",
+    "answerable": true,
+    "retrieved": [
+      "information_security_policy.md",
+      "information_security_policy.md",
+      "it_support_guide.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.5883600249495896,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q09",
+    "question": "How quickly must a lost laptop be reported to security?",
+    "answerable": true,
+    "retrieved": [
+      "information_security_policy.md",
+      "it_support_guide.md",
+      "information_security_policy.md",
+      "it_support_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6228950849239062,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q10",
+    "question": "What are the four data classification levels?",
+    "answerable": true,
+    "retrieved": [
+      "information_security_policy.md",
+      "it_support_guide.md",
+      "information_security_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6592371450099334,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q11",
+    "question": "Which days are team anchor days in the office?",
+    "answerable": true,
+    "retrieved": [
+      "remote_work_policy.md",
+      "remote_work_policy.md",
+      "leave_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6143476352415314,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q12",
+    "question": "How long can I work remotely from another country?",
+    "answerable": true,
+    "retrieved": [
+      "remote_work_policy.md",
+      "remote_work_policy.md",
+      "leave_policy.md",
+      "leave_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.8402677235929175,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q13",
+    "question": "How long is the probation period?",
+    "answerable": true,
+    "retrieved": [
+      "onboarding_guide.md",
+      "leave_policy.md",
+      "leave_policy.md",
+      "information_security_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6103844210798178,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q14",
+    "question": "What is the annual learning budget per employee?",
+    "answerable": true,
+    "retrieved": [
+      "onboarding_guide.md",
+      "leave_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6655346000706068,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q15",
+    "question": "What is the target first response time for a P1 incident?",
+    "answerable": true,
+    "retrieved": [
+      "it_support_guide.md",
+      "information_security_policy.md",
+      "onboarding_guide.md",
+      "information_security_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6510976317952917,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q16",
+    "question": "How often are laptops refreshed?",
+    "answerable": true,
+    "retrieved": [
+      "it_support_guide.md",
+      "information_security_policy.md",
+      "remote_work_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.6789644280932519,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q17",
+    "question": "Can I fly business class to a conference?",
+    "answerable": true,
+    "retrieved": [
+      "expense_policy.md",
+      "expense_policy.md",
+      "onboarding_guide.md",
+      "remote_work_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 2,
+    "top_similarity": 0.5797811100407394,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q18",
+    "question": "My grandmother died. How much time off do I get?",
+    "answerable": true,
+    "retrieved": [
+      "leave_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.670717004623767,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q19",
+    "question": "How much money do I get to set up my home desk and chair?",
+    "answerable": true,
+    "retrieved": [
+      "remote_work_policy.md",
+      "it_support_guide.md",
+      "expense_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.5447170200822774,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q20",
+    "question": "Is there a company contribution to my retirement savings?",
+    "answerable": true,
+    "retrieved": [
+      "onboarding_guide.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "expense_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.5632511207826311,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q21",
+    "question": "How fast does the screen lock when I walk away from my computer?",
+    "answerable": true,
+    "retrieved": [
+      "information_security_policy.md",
+      "it_support_guide.md",
+      "information_security_policy.md",
+      "remote_work_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.5222189518659385,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q22",
+    "question": "Who do I contact to get my VPN fixed at 7 in the evening?",
+    "answerable": true,
+    "retrieved": [
+      "it_support_guide.md",
+      "it_support_guide.md",
+      "remote_work_policy.md",
+      "information_security_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.572066435846272,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q23",
+    "question": "Can I store customer card details on a USB stick?",
+    "answerable": true,
+    "retrieved": [
+      "information_security_policy.md",
+      "it_support_guide.md",
+      "information_security_policy.md",
+      "expense_policy.md"
+    ],
+    "first_relevant_rank": 1,
+    "answer_chunk_rank": 1,
+    "top_similarity": 0.5409120809620462,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "q24",
+    "question": "How much is paid back when I drive my own car for work?",
+    "answerable": true,
+    "retrieved": [
+      "remote_work_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "leave_policy.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.5528413039690349,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "u01",
+    "question": "How many days of jury duty leave do employees get?",
+    "answerable": false,
+    "retrieved": [
+      "leave_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md",
+      "onboarding_guide.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.6538116999231819,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "u02",
+    "question": "Does the company pay for gym memberships?",
+    "answerable": false,
+    "retrieved": [
+      "expense_policy.md",
+      "onboarding_guide.md",
+      "remote_work_policy.md",
+      "expense_policy.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.5457334751627493,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "u03",
+    "question": "What is the dress code in the office?",
+    "answerable": false,
+    "retrieved": [
+      "remote_work_policy.md",
+      "expense_policy.md",
+      "leave_policy.md",
+      "remote_work_policy.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.5298089174799812,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "u04",
+    "question": "Who is the chief executive officer of Northwind Analytics?",
+    "answerable": false,
+    "retrieved": [
+      "it_support_guide.md",
+      "expense_policy.md",
+      "remote_work_policy.md",
+      "information_security_policy.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.6279034325188451,
+    "evidence": true,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "u05",
+    "question": "What is the bonus percentage for senior engineers?",
+    "answerable": false,
+    "retrieved": [
+      "onboarding_guide.md",
+      "it_support_guide.md",
+      "remote_work_policy.md",
+      "leave_policy.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.5424033171251423,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  },
+  {
+    "id": "u06",
+    "question": "Is there free parking at the headquarters?",
+    "answerable": false,
+    "retrieved": [
+      "it_support_guide.md",
+      "expense_policy.md",
+      "remote_work_policy.md",
+      "remote_work_policy.md"
+    ],
+    "first_relevant_rank": null,
+    "answer_chunk_rank": null,
+    "top_similarity": 0.4898151095832755,
+    "evidence": false,
+    "answer": null,
+    "refused": null,
+    "includes_ok": null
+  }
+]
