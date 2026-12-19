@@ -132,6 +132,7 @@ Offline baseline with the hashing embedder (no neural model), k = 4. Full report
 | --- | --- | --- | --- |
 | Keyword only | 0.67 | 0.96 | 0.79 |
 | Vector only (hashing) | 0.75 | 0.88 | 0.79 |
+| Vector only (nomic-embed-text, exact in-memory) | 0.96 | 0.96 | 0.96 |
 | **Hybrid (RRF)** | **0.79** | **0.96** | **0.85** |
 
 What this shows:
@@ -139,10 +140,17 @@ What this shows:
 - Fusion ranks the right document first more often than either retriever alone, as Hit@1 and MRR show.
 - The paraphrased questions are where word-overlap methods fail. One example is q24, which asks how much is paid back for driving your own car.
 - The hashing embedder cannot tell answerable from unanswerable questions: its similarity scores overlap. A meaning-aware refusal threshold therefore needs real embeddings.
+- On this small question set, real embeddings improve vector-only ranking over the hashing vector baseline; the detailed run and its limits are below.
 
 The `min_similarity` default (0.35) is a starting point, not a calibrated value.
 
-Results with `nomic-embed-text` and `llama3.2` are not published yet. To produce them, run the two commands above with Ollama and use the suggested threshold.
+#### Real-embedding vector run
+
+The [full report](eval/results/nomic_embed_text_vector.md), [per-question results](eval/results/nomic_embed_text_vector.json) and [reproduction script](eval/real_embedding_vector.py) use `nomic-embed-text` (digest `0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f`) on the same 6-document corpus and 30-question golden set. It reuses the project Markdown chunker and computes exact cosine ranking in memory.
+
+Hit@1, Hit@4 and MRR are all 0.96; q24 remains the one retrieval miss. The suggested `min_similarity` of 0.549 was selected from this same question set (in-sample): the evidence gate refused 4/6 unanswerable questions and wrongly refused 3/24 answerable questions. This is not a held-out estimate.
+
+This run measures vector-only retrieval. It does not measure PostgreSQL HNSW, PostgreSQL full-text search, hybrid RRF or generated answer accuracy. Those results remain unmeasured.
 
 ### Limitations
 
@@ -193,3 +201,4 @@ tests/             unit tests and pgvector integration tests
 ## Licence
 
 [MIT](LICENSE). Dependencies and models remain the property of their authors and are used under their own licences.
+
